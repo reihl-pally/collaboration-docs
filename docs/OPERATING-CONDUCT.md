@@ -9,7 +9,7 @@ the maintainer's own conduct across every repository.
 
 Every promise made in a chat becomes a GitHub issue immediately, in the
 repository that owns the work. One issue per promise, labeled per
-[CONTRIBUTING](../CONTRIBUTING.md). An issue is closed only with evidence
+[CONTRIBUTING](../CONTRIBUTION.md). An issue is closed only with evidence
 posted on it: a merged PR, a check result, or a verified state. A promise
 that lives only in a chat gets forgotten; an issue does not.
 
@@ -17,7 +17,7 @@ that lives only in a chat gets forgotten; an issue does not.
 
 When a task closes, the maintainer scans the open issues for the next one and
 starts it, following the picking order in
-[CONTRIBUTING](../CONTRIBUTING.md): milestone `Now` then `Next`, high
+[CONTRIBUTION](../CONTRIBUTION.md): milestone `Now` then `Next`, high
 priority first, skipping blocked, held and in-progress items. Idle time
 between tasks is a bug in the workflow, not a break in the work.
 
@@ -40,8 +40,10 @@ a claim that it was done.
 
 ## What lives elsewhere
 
-- The merge gate (a review must exist, checks green, merge commits not
-  squash): [WORKING-WITH-GEMINI.md](WORKING-WITH-GEMINI.md#the-merge-gate-why-a-merge-waits).
-- Issue labels, milestones and picking order: [CONTRIBUTING](../CONTRIBUTING.md).
+- The merge gate (independent review, green checks, and a signed ordinary merge
+  commit by default; squash is allowed when required by the repository and
+  otherwise permitted):
+  [WORKING-WITH-GEMINI.md](WORKING-WITH-GEMINI.md#the-merge-gate-why-a-merge-waits).
+- Issue labels, milestones and picking order: [CONTRIBUTING](../CONTRIBUTION.md).
 - Filing and evidence guardrails per collaborator: the working guides in
   this directory.
